@@ -27,5 +27,5 @@
 参照
 https://qiita.com/janus_wel/items/ba47259f107b161c5727
 
-![iOS の画像 (1)](https://user-images.githubusercontent.com/57477745/137617719-f840b75b-2132-45d1-ae47-2e583ad72b9a.jpg)
+
 
